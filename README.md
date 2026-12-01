@@ -4,7 +4,7 @@
 
 # Daniel's Frontier
 
-**Current public release: v0.9.4.2** : Windows desktop
+**Current public release: v0.9.4.3** : Windows desktop
 
 [Download the complete game](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip) : [Latest patch notes](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest)
 
@@ -13,6 +13,30 @@
 Pilot a ship through a persistent shared universe. Fight hostile fleets, travel through portals, mine resources and build equipment that changes how your ship plays.
 
 ![Combat, exploration and ship-building banner](assets/frontier-mechanics.png)
+
+## 0.9.4.3 : Flight, mining and interface
+
+### Flight and connection
+
+- Online ship stats come from the server. Unchanged stats stay out of incremental updates. Combat, rewards, skills, enemy spawning and profile saves remain server-authoritative.
+- Delayed or invalid world updates can recover without returning to sign-in. Failed flight orders can retry, and active combat prevents the movement-idle timeout.
+- Miner upgrades and other saved actions wait for a server confirmation. Gate jumps explain when range, cooldown or a pending reward blocks travel.
+- The first hit on a cold model uses its bounds while the detailed surface is prepared.
+
+### Mining and sectors
+
+- Ore reserves no longer pause production. Miners stay assigned to their original deposits. The panel shows each miner's hourly capacity, current reserve, production status and offline accrual window.
+- Unprovoked mobs stay outside the Asteroid Reef. Ore models render below passing ships.
+- Retired Salvage Frontier and its gate. Saved pilots from that sector return to Home Sector with their earned items, materials and currency. Interceptor crafting no longer requires visiting the retired sector.
+- New Sinter Glassworks, Pelagic Shoal and Disputed Meridian backgrounds, with artwork-aligned star and nebula effects and smaller atlas and minimap textures.
+
+### Launcher and interface
+
+- The launcher pursuit uses selectable ships, opponents and maps, with pause/play and a finale on entry. The game remembers the last applied selection.
+- Click the Release notes header to open it and use Esc to close it. Esc also steps back inside the Encyclopedia.
+- Workshop and Expeditions reuse their windows. The expedition preview stops rendering when minimized.
+- HUD, combat overlays, minimap, Encyclopedia and Workshop skip repeated text formatting, sizing and redraw work. Workshop reuses its cost cards.
+
 
 ## 0.9.4.2 : World and progression update
 
