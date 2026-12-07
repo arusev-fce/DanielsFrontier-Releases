@@ -4,7 +4,7 @@
 
 # Daniel's Frontier
 
-**Current public release: v0.9.4.3** : Windows desktop
+**Current public release: v0.9.4.4** : Windows desktop
 
 [Download the complete game](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip) : [Latest patch notes](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest)
 
@@ -13,6 +13,14 @@
 Pilot a ship through a persistent shared universe. Fight hostile fleets, travel through portals, mine resources and build equipment that changes how your ship plays.
 
 ![Combat, exploration and ship-building banner](assets/frontier-mechanics.png)
+
+## 0.9.4.4 : Combat smoothness and interface fixes
+
+- Routine local combat and exploration saves use the existing bounded writer queue, reducing disk waits during firing and movement. Purchases, important actions, death and explicit save confirmations retain durable saves.
+- Weapons, damage, movement, ship models, engine effects and accepted artwork are preserved.
+- Rank badges stay within their intended bounds, removing the blue wedge under the ship bars while keeping faction crests visible.
+- Hangar equipment labels reflow to fit larger text sizes without splitting words.
+- Invalid sign-in response fields and short support receipts are handled safely. Icon-sheet inputs are checked before pixel access.
 
 ## 0.9.4.3 : Flight, mining and interface
 
