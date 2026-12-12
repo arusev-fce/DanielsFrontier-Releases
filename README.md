@@ -4,7 +4,7 @@
 
 # Daniel's Frontier
 
-**Current public release: v0.9.4.4** : Windows desktop
+**Current public release: v0.9.5.0** : Windows desktop
 
 [Download the complete game](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip) : [Latest patch notes](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest)
 
@@ -13,6 +13,24 @@
 Pilot a ship through a persistent shared universe. Fight hostile fleets, travel through portals, mine resources and build equipment that changes how your ship plays.
 
 ![Combat, exploration and ship-building banner](assets/frontier-mechanics.png)
+
+## 0.9.5.0 - Fleet, combat and sector events
+
+- Fly seven rebuilt ships with revised sizes, faction crests and updated finishes.
+- See clearer shield hits, breaks, explosions and level-ups.
+- Identify pilots and enemies by name below their ships. Bosses have distinct labels.
+- Enjoy smoother crowded fights and improved handling of multiplayer updates.
+- Fly through the observatory field to deliver satellites during recovery events.
+- Check the Atlas for events and rewards. Invasions, presents and ranked payouts have changed.
+- Mythic level costs and Hard portal ore requirements have changed.
+- At level 90 with Horizon owned, choose extra Credits instead of up to 10% of Workshop Aurum on eligible orders. The full original price is required. Each Aurum saved costs 580 Credits and the extra payment preserves 1 billion Credits.
+- Selected repeat missions accept a qualifying level or star upgrade. New recurring crafting orders check affordability for the full quantity.
+- Shop, Workshop, quest and map panels have layout and usability fixes.
+- Laser pulses leave the ship's firing points. Rockets launch from beneath the hull. Impact effects follow the target surface more closely.
+- Preview ships and finishes on the title screen.
+- Select a Jump Drive destination on the sector map. Verdant Rift, Ember Reach, Sinter Glassworks and Pelagic Shoal open at levels 10, 30, 40 and 50. Disputed Meridian has no level gate.
+- Station ramp lighting, announcements, event text and large XP values are clearer.
+- Workshop orders show total costs and output counts. Regional laser and engine recipes are listed under Equipment.
 
 ## 0.9.4.4 : Combat smoothness and interface fixes
 
