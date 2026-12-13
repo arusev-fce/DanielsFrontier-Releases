@@ -4,7 +4,7 @@
 
 # Daniel's Frontier
 
-**Current public release: v0.9.5.0** : Windows desktop
+**Current public release: v0.9.5.1** : Windows desktop
 
 [Download the complete game](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip) : [Latest patch notes](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest)
 
@@ -13,6 +13,12 @@
 Pilot a ship through a persistent shared universe. Fight hostile fleets, travel through portals, mine resources and build equipment that changes how your ship plays.
 
 ![Combat, exploration and ship-building banner](assets/frontier-mechanics.png)
+
+## 0.9.5.1 - Enemy respawns, labels and sector events
+
+- Respawned enemies keep their hulls and labels. Late death effects no longer hide returning ships.
+- Nearby enemy labels stay beside your ship and below their target.
+- Sector events rotate randomly. After three identical events, the next one is different.
 
 ## 0.9.5.0 - Fleet, combat and sector events
 
