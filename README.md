@@ -14,6 +14,17 @@ Pilot a ship through a persistent shared universe. Fight hostile fleets, travel 
 
 ![Combat, exploration and ship-building banner](assets/frontier-mechanics.png)
 
+## 0.9.5.5 — Flight care
+
+- Improved station surfaces, entrance lights, delivery-field alignment and pickup glows.
+- Reduced the measured first-use shader hitch during flight near the Shoal base.
+- Improved satellite delivery safeguards, ranked-event qualification and reward recovery.
+- Fixed inventory dragging, chest reward feedback, shop quantity persistence and reported ship purchase paths.
+- Improved Workshop tracking, overlapping-window recovery, material discovery, compact panels and tutorial guidance.
+- Improved restricted-space enemy steering, delayed stopping corrections and drone-formation cooldown persistence.
+- Updated Help/legal access, ship nameplate scaling, combat summaries, diagnostics and sound cues.
+
+
 ## 0.9.5.4 · Fleet and encounters
 
 Fly the expanded fleet, defend the orbital fortress and follow the new expedition objectives. Customize your ship with designs you own. Purchases are disabled. [Full patch notes](PATCH_NOTES.md).
