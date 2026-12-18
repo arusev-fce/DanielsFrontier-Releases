@@ -4,7 +4,7 @@
 
 # Daniel's Frontier
 
-**Current public release: v0.9.5.1** : Windows desktop
+**Current release: v0.9.5.4** : Windows desktop
 
 [Download the complete game](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip) : [Latest patch notes](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest)
 
@@ -13,6 +13,10 @@
 Pilot a ship through a persistent shared universe. Fight hostile fleets, travel through portals, mine resources and build equipment that changes how your ship plays.
 
 ![Combat, exploration and ship-building banner](assets/frontier-mechanics.png)
+
+## 0.9.5.4 · Fleet and encounters
+
+Fly the expanded fleet, defend the orbital fortress and follow the new expedition objectives. Customize your ship with designs you own. Purchases are disabled. [Full patch notes](PATCH_NOTES.md).
 
 ## 0.9.5.1 - Enemy respawns, labels and sector events
 
