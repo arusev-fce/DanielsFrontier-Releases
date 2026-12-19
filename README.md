@@ -16,6 +16,16 @@
 
 Leave the station behind. Hunt hostile fleets, cross sector gates and turn the wreckage of your last fight into the equipment for your next one. Build a pilot, tune a ship and find your place on the frontier.
 
+## 0.9.5.6 ? Factions and flight
+
+- Enemy health bars and names remain anchored to their own hull when ships pass nearby.
+- Stabilized the server and latency readout while numbers change.
+- Redesigned faction selection with commander portraits, clearer faction details and an owned-ship preview.
+- Added the first-choice ship reveal and corrected faction finishes for returning and older profiles.
+- Updated the standalone updater to the game's violet styling.
+- Added private Discord help and on-demand Europe1 status with Refresh.
+
+
 ## Download and play
 
 [![Download Daniel's Frontier for Windows - always the latest public release](assets/frontier-download-0955.png)](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip)
