@@ -56,7 +56,7 @@ providers described in the [Privacy Notice](PRIVACY_NOTICE.md).
 
 ## Cosmetic previews
 
-Frontier Atelier lets you try cosmetic items. Example prices are illustrative. No payments are taken. In offline test profiles, simulated orders stay on the device and do not give an online account any items. Cosmetic choices never change combat, rewards or progression.
+Frontier Atelier previews and simulated orders are limited to offline development tests. The public game does not accept cosmetic payments. Cosmetic choices never change combat, rewards or progression.
 
 Other pilots can see equipped ship, drone, nameplate and weapon appearances when online appearance sharing is available. Enemy, station, buoy and portal choices stay on the local device.
 
