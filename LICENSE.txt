@@ -29,3 +29,5 @@ Separate written permission is required for uses beyond the permissions
 above, unless another applicable license or law permits them. Permission
 requests may be directed to the official project account, arusev-fce, at
 https://github.com/arusev-fce.
+
+Music credits and licence links are available in the game's Credits screen and in MUSIC_CREDITS.md inside the Windows download.
