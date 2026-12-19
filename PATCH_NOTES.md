@@ -11,3 +11,13 @@
 Known limitations: a brief movement hiccup remains under investigation. Online peer/reconnect behavior and some UI/visual edges have narrower verification than the local fixtures. No unapproved present-reward reduction, dealer or moderation implementation is included.
 
 [Previous releases and patch notes](https://github.com/arusev-fce/DanielsFrontier-Releases/releases).
+
+## 0.9.5.6 ? Factions and flight
+
+- Enemy health bars and names remain anchored to their own hull when ships pass nearby.
+- Stabilized the server and latency readout while numbers change.
+- Redesigned faction selection with commander portraits, clearer faction details and an owned-ship preview.
+- Added the first-choice ship reveal and corrected faction finishes for returning and older profiles.
+- Updated the standalone updater to the game's violet styling.
+- Added private Discord help and on-demand Europe1 status with Refresh.
+
