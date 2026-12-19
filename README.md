@@ -10,20 +10,22 @@
 
 [Latest patch notes](PATCH_NOTES.md) · [Release history](https://github.com/arusev-fce/DanielsFrontier-Releases/releases) · [Getting started](#download-and-play) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
 
-**Current release: v0.9.5.5**
+**Current release: v0.9.5.6**
 
 </div>
 
 Leave the station behind. Hunt hostile fleets, cross sector gates and turn the wreckage of your last fight into the equipment for your next one. Build a pilot, tune a ship and find your place on the frontier.
 
-## 0.9.5.6 ? Factions and flight
+## 0.9.5.6 - Factions and flight
 
-- Enemy health bars and names remain anchored to their own hull when ships pass nearby.
-- Stabilized the server and latency readout while numbers change.
-- Redesigned faction selection with commander portraits, clearer faction details and an owned-ship preview.
-- Added the first-choice ship reveal and corrected faction finishes for returning and older profiles.
-- Updated the standalone updater to the game's violet styling.
-- Added private Discord help and on-demand Europe1 status with Refresh.
+- Enemy labels stay anchored to their ships, and changing latency values no longer shift the readout.
+- Meet the faction commanders, compare faction details and preview your owned ship before choosing.
+- First-choice ship reveal, corrected faction finishes for older profiles and violet updater styling.
+- Private Discord help and on-demand Europe1 status with Refresh.
+
+**Known issues:** a brief movement hiccup near bases, brief hull overlap during the faction reveal, and label overlap when ships occupy the same screen position.
+
+[Read the full patch notes](PATCH_NOTES.md).
 
 
 ## Download and play
