@@ -8,7 +8,7 @@
 
 ### [Download the latest game](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip)
 
-[Latest release & patch notes](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest) · [Getting started](#download-and-play) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
+[Latest patch notes](PATCH_NOTES.md) · [Release history](https://github.com/arusev-fce/DanielsFrontier-Releases/releases) · [Getting started](#download-and-play) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
 
 **Current release: v0.9.5.5**
 
@@ -38,7 +38,7 @@ For later releases, use **Check for updates** in the game. Keep your saves and s
 | --- | --- | --- |
 | Fit lasers, rockets and drones. Read the fight through hull damage, shield impacts and enemy tiers. | Travel between sectors, discover stations, gather ore and take on expeditions and rotating events. | Turn earned materials into equipment. Tune weapons, generators, utilities and drones through crafting and upgrades. |
 
-- **Seven player ships** with distinct silhouettes, faction markings and equipment layouts.
+- **Player ships** with distinct silhouettes, faction markings and equipment layouts.
 - **Three faction identities:** Home Sector Alliance, Verdant Rift Conservancy and Ember Rescue Corps.
 - **Shared-world play:** encounter other pilots, group up and contribute to sector events.
 - **A dedicated PvP sector:** Disputed Meridian is separate from the PvE event rotation.
