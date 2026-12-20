@@ -10,23 +10,22 @@
 
 [Latest patch notes](PATCH_NOTES.md) · [Release history](https://github.com/arusev-fce/DanielsFrontier-Releases/releases) · [Getting started](#download-and-play) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
 
-**Current release: v0.9.5.6**
+**Current release: v0.9.5.7**
 
 </div>
 
 Leave the station behind. Hunt hostile fleets, cross sector gates and turn the wreckage of your last fight into the equipment for your next one. Build a pilot, tune a ship and find your place on the frontier.
 
-## 0.9.5.6 - Factions and flight
+## 0.9.5.7 - Startup and account care
 
-- Enemy labels stay anchored to their ships, and changing latency values no longer shift the readout.
-- Meet the faction commanders, compare faction details and preview your owned ship before choosing.
-- First-choice ship reveal, corrected faction finishes for older profiles and violet updater styling.
-- Private Discord help and on-demand Europe1 status with Refresh.
+- More reliable ship-preview startup, sharper scaled nameplates and corrected English labels.
+- Remembered-device controls and improved account recovery and support reliability.
+- New-player settings start at 30% volume, HUD 1, pilot deck 0.7 and nameplates 1. Existing preferences are preserved.
+- Updated bundled runtime; Europe1 remains open for registration without an invite.
 
 **Known issues:** a brief movement hiccup near bases, brief hull overlap during the faction reveal, and label overlap when ships occupy the same screen position.
 
 [Read the full patch notes](PATCH_NOTES.md).
-
 
 ## Download and play
 
@@ -56,19 +55,6 @@ For later releases, use **Check for updates** in the game. Keep your saves and s
 - **A dedicated PvP sector:** Disputed Meridian is separate from the PvE event rotation.
 - **A growing pilot:** improve your equipment, invest in skills and work through story and recurring objectives.
 
-## What's new in 0.9.5.5
-
-- Refined station surfaces, entrance lights, delivery alignment and pickup glows.
-- Reduced the first-use flight stutter measured near the Pelagic Shoal base.
-- Improved satellite delivery safeguards, ranked-event qualification and reward recovery.
-- Fixed inventory dragging, chest reward feedback, shop quantity persistence and reported ship purchase paths.
-- Improved Workshop tracking, overlapping-window recovery, material discovery and tutorial guidance.
-- Improved restricted-space enemy steering and delayed stopping corrections.
-- Updated ship nameplates, combat summaries, Help access and sound cues.
-
-[Read the release notes](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest).
-
-**Known issues:** a brief movement hiccup remains under investigation. Enemy nameplates can detach from their ships; a correction is in progress. This page describes the published build, not an unreleased fix.
 
 ## Help, privacy and ownership
 

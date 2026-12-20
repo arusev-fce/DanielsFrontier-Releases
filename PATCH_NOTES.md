@@ -1,3 +1,16 @@
+# Daniel's Frontier 0.9.5.7
+
+- Improved startup reliability when loading ship previews.
+- Sharper pilot and clan text at different nameplate scales.
+- Corrected unreadable English labels throughout the interface.
+- New-player defaults: master volume 30%, HUD scale 1, pilot deck 0.7 and nameplates 1. Existing preferences are preserved.
+- Added remembered-device controls and options to sign out individual devices or every session.
+- Updated the bundled .NET runtime and improved account, email and support reliability.
+
+Known issues: the reported brief movement hiccup and short faction-reveal overlap remain under investigation. Story changes are not included. The Windows application remains unsigned.
+
+---
+
 # Daniel's Frontier 0.9.5.6 - Factions and flight
 
 Released 19 December 2026. Available on Europe1 and the private server.
