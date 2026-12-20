@@ -2,6 +2,8 @@
 
 17 December 2026 · Free release
 
+Technical update: 20 December 2026 (version 0.9.5.7).
+
 ## Before you connect
 
 Aleksander Kapitanidis, based in Sofia 1000, Central district, Bulgaria, is the sole operator and data controller for Europe1 and Private. Both game servers and the operator's backup computer are in Bulgaria. For privacy requests, write to privacy@contact.bratochki.com. For support and abuse reports, write to support@contact.bratochki.com.
@@ -40,7 +42,7 @@ We process your ships, equipment, balances, inventory, skills, XP, Honor, positi
 
 The game stores local saves and backups, profile lists, display and HUD preferences, logs, server selection, update caches and installation backups. Display settings can include monitor and window details. Uninstalling may leave files behind.
 
-“Remember email and password” is optional. On Windows, Credential Manager stores the login for the selected server under your Windows account. Clear the checkbox on each server whose saved login you want to remove. Protect your Windows account. Login details travel to the selected official service over HTTPS.
+Optional remembered-device sign-in uses a server-specific grant stored in Windows Credential Manager under your Windows account. The server stores its hash and expiry. You can review remembered devices and sign out one device or every session. Older saved passwords are removed after successful migration or when you clear the saved sign-in. Protect your Windows account. Login details travel to the selected official service over HTTPS.
 
 Where required, registration opens Microsoft WebView2 for Cloudflare Turnstile. Its local browser profile can keep cookies, cache and browser storage between checks. Camera and microphone permission requests are denied. Automated checks can block registration, limit requests, reject invalid actions or expire sessions. Contact support for a human review if you believe a restriction is wrong.
 
@@ -89,7 +91,7 @@ Faction badge synchronization is separate from basic account linking. Before off
 ## How long we keep information
 
 - **Accounts, agreements and pilots.** We keep account records, agreement history and online progress while your account is active. We review inactivity after 24 months and give at least 30 days’ notice before deleting for inactivity. After verified closure or erasure we aim to remove ordinary active records within 30 days, without extending legal deadlines. We explain any limited retention needed for a claim or legal duty.
-- **Access security.** Sessions expire after eight hours, recovery codes after ten minutes and unsuccessful sign-in windows after 15 minutes without another failed attempt. While the server runs, it checks expired records at startup and every 12 hours. Expiry prevents use even if deletion is delayed.
+- **Access security.** Access sessions expire after eight hours. Optional remembered-device grants expire after 30 days and can be revoked sooner. Password resets and account restrictions revoke applicable grants. Recovery codes expire after ten minutes; unsuccessful sign-in windows expire after 15 minutes without another failed attempt. Expiry prevents use even if deletion is delayed.
 - **Invitations, routine admin records and support.** We remove routine records within 90 days of invitation use or expiry, completion of a correction or closure of the support case. We review abuse and ban evidence after six months and periodically thereafter. We review the minimal privacy-request register after 12 months and remove unnecessary entries.
 - **Backups and logs.** We rotate operator backups, including copies on the backup PC, and routine logs within 30 days. Copies awaiting rotation are restricted. Recorded deletions must be reapplied before a restore returns to service.
 - **Chat and events.** Each sector has a shared in-memory delivery history. The server normally trims events older than 15 seconds and caps each history at 4,096 events or an estimated 2 MiB. The client displays up to 80 messages per channel. To moderate chat, the server checks messages for abuse and spam. It temporarily keeps up to 160 recent messages per recipient in memory for reporting. Reports are available for up to ten minutes, until capacity is reached or the server restarts. A report saves the selected message, channel, sender and reporter identifiers, category and time for human review. Automatic warnings record the account, reason and time without the blocked text. Repeated violations can automatically restrict chat. Ask support for human review. Routine moderation records including reports and decisions are removed at the first moderation database cleanup after 90 days. The client stores chat preferences and muted account identifiers on your device. Separate support cases follow the case rules. Other players control their own copies.
