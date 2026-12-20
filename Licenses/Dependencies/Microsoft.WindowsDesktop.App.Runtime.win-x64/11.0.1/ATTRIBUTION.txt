@@ -1,0 +1,3 @@
+Microsoft.WindowsDesktop.App.Runtime.win-x64 11.0.1
+https://www.nuget.org/packages/Microsoft.WindowsDesktop.App.Runtime.win-x64/11.0.1
+Bundled self-contained runtime; original vendor notices accompany this file.
