@@ -10,20 +10,21 @@
 
 [Latest patch notes](PATCH_NOTES.md) · [Release history](https://github.com/arusev-fce/DanielsFrontier-Releases/releases) · [Getting started](#download-and-play) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
 
-**Current release: v0.9.5.7**
+**Current release: v0.9.5.8**
 
 </div>
 
 Leave the station behind. Hunt hostile fleets, cross sector gates and turn the wreckage of your last fight into the equipment for your next one. Build a pilot, tune a ship and find your place on the frontier.
 
-## 0.9.5.7 - Startup and account care
+## 0.9.5.8 - Portals and progression
 
-- More reliable ship-preview startup, sharper scaled nameplates and corrected English labels.
-- Remembered-device controls and improved account recovery and support reliability.
-- New-player settings start at 30% volume, HUD 1, pilot deck 0.7 and nameplates 1. Existing preferences are preserved.
-- Updated bundled runtime; Europe1 remains open for registration without an invite.
+- Distinct portal objectives, helper permits, convoy decoys and cargo recovery; fixed completion rewards for qualified survivors.
+- Legendary equipment unlocks at level 35 and Mythic at 50, with matching drops and crafting eligibility.
+- Revised Legendary/Mythic upgrade curves; Common-Epic costs and full server-event bracket payouts are unchanged.
+- Improved HUD text, navigation arrows, ship labels, drone spacing and close-zoom station presentation.
+- Clearer pause navigation, compact reward logs, batch disenchantment and Encyclopedia search; corrected pickup and delivery effects.
 
-**Known issues:** a brief movement hiccup near bases, brief hull overlap during the faction reveal, and label overlap when ships occupy the same screen position.
+**Known issues:** brief movement hiccups near bases, brief hull overlap during the faction reveal, and label overlap when ships occupy the same screen position.
 
 [Read the full patch notes](PATCH_NOTES.md).
 

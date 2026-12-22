@@ -1,3 +1,18 @@
+# Daniel's Frontier 0.9.5.8 - Portals and progression
+
+- Improved HUD text fitting, navigation arrows, ship labels and drone formation spacing.
+- Corrected station close-zoom presentation and portal backdrop overlap.
+- Simplified pause navigation, compact reward logs and encyclopedia searching; added batch disenchantment.
+- Reworked portal objectives, helper access, convoy decoys and cargo recovery. Portal enemies no longer pay ordinary kill rewards; qualified survivors receive fixed completion rewards.
+- Fixed portal-kill quest progress without changing quest rewards.
+- Legendary equipment unlocks at pilot level 35 and Mythic at 50, with matching drop and crafting eligibility.
+- Adjusted Legendary and Mythic upgrade curves, with more investment in final upgrades. Full server-event bracket payouts are unchanged.
+- Fixed missing pickup and satellite-delivery effects when updates arrive before animation confirmation.
+
+Existing equipment, progress and settings are preserved. Europe1 and private-server accounts remain separate.
+
+---
+
 # Daniel's Frontier 0.9.5.7
 
 - Improved startup reliability when loading ship previews.
