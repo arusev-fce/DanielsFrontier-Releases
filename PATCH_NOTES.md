@@ -3,7 +3,7 @@
 - Fixed the in-game Discord button opening a members-only channel instead of a joining invitation.
 - Added hotfix version support to future update checks and release history.
 
-**Updating from 0.9.5.8:** download the latest Windows ZIP manually and extract it into a new folder. Your saved pilots and settings are preserved.
+**Already playing?** Use **Check for updates** in the game to install this hotfix. Your pilots and settings are preserved.
 
 Gameplay, rewards and both servers remain unchanged from 0.9.5.8.
 

@@ -20,7 +20,7 @@ Leave the station behind. Hunt hostile fleets, cross sector gates and turn the w
 
 - The in-game Discord button now opens a permanent community invitation.
 - Future update checks and release history recognize hotfix version numbers.
-- **Updating from 0.9.5.8:** download the latest ZIP manually and extract it into a new folder. Saved pilots and settings are stored separately.
+- **Already playing?** Use **Check for updates** in the game to install this hotfix. Your pilots and settings are preserved.
 - Gameplay, rewards and servers are unchanged.
 
 ## 0.9.5.8 - Portals and progression
@@ -47,7 +47,7 @@ Leave the station behind. Hunt hostile fleets, cross sector gates and turn the w
 
 Europe1 and the private server have separate accounts. The private server remains invitation-only.
 
-After installing 0.9.5.8.1, use **Check for updates** for later releases. Keep your saves and settings when updating. The download is a complete Windows client, not a source-code package.
+Use **Check for updates** in the game for this hotfix and later releases. Keep your saves and settings when updating. The download is a complete Windows client, not a source-code package.
 
 > **Windows notice:** the game is not digitally signed yet, so Windows may show an unrecognized-publisher warning. Download only from the official release link above. Do not disable your security software.
 
