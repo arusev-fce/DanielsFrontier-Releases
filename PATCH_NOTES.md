@@ -1,3 +1,14 @@
+# Daniel's Frontier 0.9.5.8.1 - Discord joining hotfix
+
+- Fixed the in-game Discord button opening a members-only channel instead of a joining invitation.
+- Added hotfix version support to future update checks and release history.
+
+**Updating from 0.9.5.8:** download the latest Windows ZIP manually and extract it into a new folder. Your saved pilots and settings are preserved.
+
+Gameplay, rewards and both servers remain unchanged from 0.9.5.8.
+
+---
+
 # Daniel's Frontier 0.9.5.8 - Portals and progression
 
 - Improved HUD text fitting, navigation arrows, ship labels and drone formation spacing.
@@ -16,7 +27,7 @@ Existing equipment, progress and settings are preserved. Europe1 and private-ser
 - Brief movement hiccups near bases.
 - Brief preview/world hull overlap during the faction reveal.
 - Fixed ship labels may overlap when ships occupy the same screen position.
-- The in-game Discord button opens a members-only channel. New members can use the [Discord invitation](https://discord.gg/U4crzaZVm); the client correction is being prepared.
+- Discord joining is fixed in 0.9.5.8.1; the button now opens a permanent community invitation.
 - Portal reconnects and progress recovery on slower connections remain under review.
 
 

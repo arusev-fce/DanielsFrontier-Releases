@@ -10,11 +10,18 @@
 
 [Latest patch notes](PATCH_NOTES.md) · [Release history](https://github.com/arusev-fce/DanielsFrontier-Releases/releases) · [Getting started](#download-and-play) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
 
-**Current release: v0.9.5.8**
+**Current release: v0.9.5.8.1**
 
 </div>
 
 Leave the station behind. Hunt hostile fleets, cross sector gates and turn the wreckage of your last fight into the equipment for your next one. Build a pilot, tune a ship and find your place on the frontier.
+
+## 0.9.5.8.1 - Discord joining hotfix
+
+- The in-game Discord button now opens a permanent community invitation.
+- Future update checks and release history recognize hotfix version numbers.
+- **Updating from 0.9.5.8:** download the latest ZIP manually and extract it into a new folder. Saved pilots and settings are stored separately.
+- Gameplay, rewards and servers are unchanged.
 
 ## 0.9.5.8 - Portals and progression
 
@@ -40,7 +47,7 @@ Leave the station behind. Hunt hostile fleets, cross sector gates and turn the w
 
 Europe1 and the private server have separate accounts. The private server remains invitation-only.
 
-For later releases, use **Check for updates** in the game. Keep your saves and settings when updating. The download is a complete Windows client, not a source-code package.
+After installing 0.9.5.8.1, use **Check for updates** for later releases. Keep your saves and settings when updating. The download is a complete Windows client, not a source-code package.
 
 > **Windows notice:** the game is not digitally signed yet, so Windows may show an unrecognized-publisher warning. Download only from the official release link above. Do not disable your security software.
 
@@ -59,7 +66,7 @@ For later releases, use **Check for updates** in the game. Keep your saves and s
 
 ## Help, privacy and ownership
 
-[Join the Discord community](https://discord.gg/U4crzaZVm) — player help, ship builds, groups and release updates.
+[Join the Discord community](https://discord.gg/bYGHTZ7juN) — player help, ship builds, groups and release updates.
 
 Use the game's **Help & info** links for support and legal information. Community members can also use the official Discord's private support tickets.
 
