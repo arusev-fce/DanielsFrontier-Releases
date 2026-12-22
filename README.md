@@ -59,6 +59,8 @@ For later releases, use **Check for updates** in the game. Keep your saves and s
 
 ## Help, privacy and ownership
 
+[Join the Discord community](https://discord.gg/U4crzaZVm) — player help, ship builds, groups and release updates.
+
 Use the game's **Help & info** links for support and legal information. Community members can also use the official Discord's private support tickets.
 
 [Terms of Service / EULA](EULA.md) · [Privacy notice](PRIVACY_NOTICE.md) · [Game and community rules](GAME_AND_COMMUNITY_RULES.md) · [Third-party notices](THIRD_PARTY_NOTICES.txt)

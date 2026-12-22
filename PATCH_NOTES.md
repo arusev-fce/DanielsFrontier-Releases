@@ -11,6 +11,15 @@
 
 Existing equipment, progress and settings are preserved. Europe1 and private-server accounts remain separate.
 
+### Known issues in 0.9.5.8
+
+- Brief movement hiccups near bases.
+- Brief preview/world hull overlap during the faction reveal.
+- Fixed ship labels may overlap when ships occupy the same screen position.
+- The in-game Discord button opens a members-only channel. New members can use the [Discord invitation](https://discord.gg/U4crzaZVm); the client correction is being prepared.
+- Portal reconnects and progress recovery on slower connections remain under review.
+
+
 ---
 
 # Daniel's Frontier 0.9.5.7
