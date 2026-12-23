@@ -6,30 +6,22 @@
 
 **Free to play · Windows 64-bit · Online space combat and exploration**
 
-### [Download the latest game](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip)
+### [Download the latest game](https://github.com/arusev-fce/DanielsFrontier-Releases/releases/latest/download/DanielsFrontier-Windows.zip)   |   [Join the official Discord](https://discord.gg/bYGHTZ7juN)
 
 [Latest patch notes](PATCH_NOTES.md) · [Release history](https://github.com/arusev-fce/DanielsFrontier-Releases/releases) · [Getting started](#download-and-play) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
 
-**Current release: v0.9.5.8.1**
+**Current release: v0.9.5.9**
 
 </div>
 
 Leave the station behind. Hunt hostile fleets, cross sector gates and turn the wreckage of your last fight into the equipment for your next one. Build a pilot, tune a ship and find your place on the frontier.
 
-## 0.9.5.8.1 - Discord joining hotfix
+## 0.9.5.9 - Flight and progression
 
-- The in-game Discord button now opens a permanent community invitation.
-- Future update checks and release history recognize hotfix version numbers.
-- **Already playing?** Use **Check for updates** in the game to install this hotfix. Your pilots and settings are preserved.
-- Gameplay, rewards and servers are unchanged.
-
-## 0.9.5.8 - Portals and progression
-
-- Distinct portal objectives, helper permits, convoy decoys and cargo recovery; fixed completion rewards for qualified survivors.
-- Legendary equipment unlocks at level 35 and Mythic at 50, with matching drops and crafting eligibility.
-- Revised Legendary/Mythic upgrade curves; Common-Epic costs and full server-event bracket payouts are unchanged.
-- Improved HUD text, navigation arrows, ship labels, drone spacing and close-zoom station presentation.
-- Clearer pause navigation, compact reward logs, batch disenchantment and Encyclopedia search; corrected pickup and delivery effects.
+- Fly against smoother patrols, spot dropped cargo more easily and track rewards in a clearer event log.
+- Compare ship requirements and revised quest rewards. You can buy any ship you qualify for without owning its predecessor.
+- Control music from the pilot deck and preview ship finishes in Frontier Atelier. Purchases are disabled.
+- Choose **Offline** and type `/help` in chat to try optional single-player controls.
 
 **Known issues:** brief movement hiccups near bases, brief hull overlap during the faction reveal, and label overlap when ships occupy the same screen position.
 
@@ -47,7 +39,7 @@ Leave the station behind. Hunt hostile fleets, cross sector gates and turn the w
 
 Europe1 and the private server have separate accounts. The private server remains invitation-only.
 
-Use **Check for updates** in the game for this hotfix and later releases. Keep your saves and settings when updating. The download is a complete Windows client, not a source-code package.
+Use **Check for updates** in the game to install the latest release. Keep your saves and settings when updating. The download is a complete Windows client, not a source-code package.
 
 > **Windows notice:** the game is not digitally signed yet, so Windows may show an unrecognized-publisher warning. Download only from the official release link above. Do not disable your security software.
 
@@ -65,8 +57,6 @@ Use **Check for updates** in the game for this hotfix and later releases. Keep y
 
 
 ## Help, privacy and ownership
-
-[Join the Discord community](https://discord.gg/bYGHTZ7juN) — player help, ship builds, groups and release updates.
 
 Use the game's **Help & info** links for support and legal information. Community members can also use the official Discord's private support tickets.
 
