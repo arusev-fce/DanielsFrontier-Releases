@@ -1,3 +1,16 @@
+# Daniel's Frontier 0.9.5.9 | Flight and progression
+
+- Enemy patrols turn more smoothly and crowd new arrivals less often.
+- Dropped cargo is easier to see and collect. Newly acquired items stand out in Cargo.
+- Equipment above your pilot level returns to Cargo until you meet its requirement.
+- Revised ship prices, pilot requirements, quest rewards and event presents. You can buy a ship without owning its predecessor.
+- The event log separates encounters. Improved quest tracking, map proportions, nameplates and gate messages.
+- Control music from the pilot deck and listen for distinct loot and activity sounds.
+- Future updates can reuse unchanged files. Earlier versions install this update through the existing update button.
+- Offline pilots can type /help to explore optional single-player controls. Preview cosmetics in Frontier Atelier. Purchases are disabled.
+
+**Already playing?** Select **Check for updates** in the game. This release requires the full download. You do not need to reinstall.
+
 # Daniel's Frontier 0.9.5.8.1 - Discord joining hotfix
 
 - Fixed the in-game Discord button opening a members-only channel instead of a joining invitation.
