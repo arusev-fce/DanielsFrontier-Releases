@@ -59,21 +59,61 @@ Use **Network** to see how sectors connect. Switch to **Local chart** to find th
 
 ### Choose your next ship
 
-![Wayfarer fitting screen with equipment slots and Cargo filters](assets/0959/wayfarer.png)
+What made you turn back on your last flight? If a patrol broke through your shields, look at hull strength and generator slots. If you spent the fight chasing targets out of range, check the ship’s speed before buying a heavier frame.
 
-You can save straight for the hull you want. Meet its pilot level and price, and you can buy it without owning its predecessor. Compare the base hull and fitting slots of these seven ships before you spend your Credits or Aurum.
+You can save straight for any ship once you meet its pilot level and price. Keep some currency aside for equipment. Empty weapon slots won’t win the next fight.
 
-| Ship | Base hull | Lasers | Rockets | Generators | Utilities | Drones | Devices |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Wayfarer | 2,000 | 6 | 1 | 4 | 4 | 5 | 1 |
-| Vanguard | 5,000 | 10 | 2 | 6 | 6 | 8 | 1 |
-| Peregrine | 10,000 | 14 | 3 | 8 | 8 | 10 | 2 |
-| Bastion | 20,000 | 18 | 4 | 10 | 10 | 12 | 3 |
-| Arclight | 35,000 | 22 | 6 | 16 | 12 | 16 | 3 |
-| Stormrider | 60,000 | 26 | 8 | 22 | 16 | 20 | 3 |
-| Horizon | 100,000 | 30 | 10 | 30 | 20 | 20 | 4 |
+#### 🔵 Wayfarer · Learn your loadout
 
-For a drone build, Stormrider and Horizon both carry 20 drones. Horizon adds a fourth device slot and 40,000 more base hull, while Stormrider is faster. If you already like your ship, open **Workshop** to craft equipment, raise its level, add stars or refine its attributes.
+<p align="center">
+  <img src="assets/0959/fleet-wayfarer.jpg" width="540" alt="Wayfarer in blue and orange above the Home Sector starfield">
+</p>
+
+Your first ship has room for **six lasers, one rocket launcher and five drones**. Start with a familiar target like a Salvage Scout. Try the same fight after changing one piece of equipment. Watch how long your shields last and how quickly you can bring down the Scout.
+
+<details>
+<summary><strong>Inside the Wayfarer · Open the fitting screen</strong></summary>
+
+![Wayfarer equipment slots and Cargo filters](assets/0959/wayfarer.png)
+
+The equipment slots surround your ship. Use the Cargo filters on the right to find an item by type or rarity. Open **Workshop** to craft equipment, raise its level, add stars or refine its attributes.
+
+</details>
+
+#### 🟢 Vanguard or Peregrine · Build a faster patrol ship
+
+<p align="center">
+  <img src="assets/0959/fleet-vanguard.jpg" width="48%" alt="Vanguard in flight">
+  <img src="assets/0959/fleet-peregrine.jpg" width="48%" alt="Peregrine in flight">
+</p>
+
+**Vanguard** · The red hull on the left gives you a second rocket launcher and room for eight drones. Its 5,000 base hull gives you more time to break away when a second patrol joins the fight.
+
+**Peregrine** · The swept green wings on the right belong to the faster of the two. A second device slot gives you room to experiment without giving up the device you already rely on. You also get double Vanguard’s base hull.
+
+#### 🟠 Bastion or Arclight · Stay in the fight
+
+<p align="center">
+  <img src="assets/0959/fleet-bastion.jpg" width="48%" alt="Bastion in flight">
+  <img src="assets/0959/fleet-arclight.jpg" width="48%" alt="Arclight in flight">
+</p>
+
+**Bastion** · The broad blue hull doubles Peregrine’s base hull again, to **20,000**. The trade-off is speed. Take Bastion if you’d rather hold your ground than chase a retreating target.
+
+**Arclight** · Look for the curved wings on the right. Arclight adds six generator slots over Bastion and expands the drone bay from 12 to 16. If you’ve already collected good generators and drones, this is where you can put them to work together.
+
+#### 🟣 Stormrider or Horizon · Speed or staying power?
+
+<p align="center">
+  <img src="assets/0959/fleet-stormrider.jpg" width="48%" alt="Stormrider in flight">
+  <img src="assets/0959/fleet-horizon.jpg" width="48%" alt="Horizon in flight">
+</p>
+
+**Stormrider** · The green ship on the left is the fastest of these seven. It carries **20 drones**, just as many as Horizon. If you like closing gaps quickly and bringing a full formation with you, this is a good place to spend your Aurum.
+
+**Horizon** · The twin outer hulls frame a ship with **100,000 base hull**, 30 laser mounts and a fourth device slot. You gain 40,000 hull over Stormrider, but you’ll feel the slower pace on a long trip across a sector.
+
+> **Before you buy** · Open the in-game Encyclopedia and search for the ship by name to inspect its model in 3D. The portraits above show faction finishes at different zoom levels.
 
 ### Fly your colours
 
@@ -103,6 +143,6 @@ Pause playback, skip ahead or go back a track above the minimap. Open the arrow 
 
 [Terms of Service / EULA](EULA.md) · [Privacy notice](PRIVACY_NOTICE.md) · [Game and community rules](GAME_AND_COMMUNITY_RULES.md) · [Third-party notices](THIRD_PARTY_NOTICES.txt)
 
-The header and download banners are AI-assisted promotional artwork. The six other images are in-engine captures from local 0.9.5.9 review sessions, including a staged two-pilot flight, the title sequence and a close-up of the deck. Pilot names and inventory contents are examples.
+The header and download banners are AI-assisted promotional artwork. The 13 other images are in-engine captures from local 0.9.5.9 review sessions, including seven staged ship portraits, a two-pilot flight, the title sequence and a close-up of the deck. Pilot names and inventory contents are examples.
 
 Daniel's Frontier is proprietary. Public downloads do not grant permission to reuse its code, artwork or other assets. Game source, server packages and owner tools remain private. Third-party components retain their own licences.
