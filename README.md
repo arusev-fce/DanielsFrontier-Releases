@@ -16,7 +16,7 @@
 
 Your Wayfarer leaves Home Sector with six laser slots and a choice. Hunt Salvage Scouts near the station, follow the ore fields toward the gate, or bring another pilot along for the jump to Verdant Rift. What you bring back pays for the next flight.
 
-![Two pilots flying alongside the Home Sector station](assets/0959/wingmates.png)
+![Wayfarer and five drones firing on the Ironwake Siege Core with lasers and a rocket in flight](assets/0959/ironwake.jpg)
 
 ## 0.9.5.9 | Flight and progression
 
@@ -49,6 +49,16 @@ Open **Quests**, choose a Main objective and turn on **Tracker**. Start with a S
 
 After the fight, look for glowing chests. Check the **Event log** to see what each encounter paid, then open **Inventory** to find newly acquired gear. If your next upgrade needs ore, the Sector atlas can help you plan a mining run.
 
+### 🔴 From a patrol to a boss fight
+
+![Laser impacts on a Salvage Guardian as five drones circle the Wayfarer](assets/0959/guardian.jpg)
+
+**Salvage Guardian** · Follow the green laser pulses to the shield impacts. The bright trail between the ships is a rocket closing on the Guardian. The five smaller craft around the Wayfarer are its fitted drones. Try a different formation from the station Shop to change how they fly around you.
+
+![Ironwake Siege Core returns fire and the Wayfarer's shield falls to 16 percent](assets/0959/return-fire.jpg)
+
+**Ironwake Siege Core** · The opening shot at the top of this page shows the first volley. Here’s the return fire. The Wayfarer has just 16% shield left, while the boss still has most of its shield. Watch your own gauges as closely as the target panel before committing to another pass.
+
 ### Read the sector before you jump
 
 ![The Home Sector local chart with the base, ore fields and gate to Verdant Rift](assets/0959/chart.png)
@@ -56,6 +66,26 @@ After the fight, look for glowing chests. Check the **Event log** to see what ea
 Use **Network** to see how sectors connect. Switch to **Local chart** to find the station, ore deposits and gates in your current sector. In Home Sector, the route from the base to the Verdant Rift gate takes you past several mining sites. Look for Ferrite Ore and Cuprite Ore along the way.
 
 **Disputed Meridian** is the dedicated PvP sector. It sits outside the regular PvE event rotation.
+
+### 🟡 Back at the station
+
+![The station Shop with equipment categories, ship preview and Hangar shortcut](assets/0959/station-shop.jpg)
+
+**Buy equipment** · Fly within range of the station and open **Shop**. Browse lasers, rockets, shields, engines and drones, or search for a particular item. Check the currency and pilot level before buying. The **Ships** category is for buying a hull. **Open Hangar** lets you switch between ships you already own.
+
+**Fit your purchases** · Open **Inventory** and look in Cargo. Filter by type to find the right part, then narrow the list by rarity. Compare the item with your current equipment and choose a compatible slot. A drone needs a drone bay, and a formation changes how your drones move.
+
+![Inventory with the Wayfarer, its fitted weapons and Cargo filters](assets/0959/wayfarer.png)
+
+### 🟣 Build a Veilweave Cloak
+
+![Workshop showing the Veilweave Cloak recipe and where to find missing materials](assets/0959/workshop.jpg)
+
+Open **Workshop → Craft → Devices** and select **Veilweave Cloak**. The recipe tells you what you own, what you still need and where to look. For example, salvage Mechanical Components in Home Sector and mine Cobalt Ore in Verdant Rift. Scroll through the full list before heading out.
+
+At pilot level 35, once you have the materials, Credits and Aurum, choose **Fabricate**. The cloak conceals your ship for 2.5 seconds. You can still take damage, and firing breaks concealment. Save it for the moment you need to reposition.
+
+**Keeping a favourite weapon?** Open **Upgrade** to raise its level, add stars or refine its attributes. Check the cost before spending the materials you set aside for your next device.
 
 ### Choose your next ship
 
@@ -70,15 +100,6 @@ You can save straight for any ship once you meet its pilot level and price. Keep
 </p>
 
 Your first ship has room for **six lasers, one rocket launcher and five drones**. Start with a familiar target like a Salvage Scout. Try the same fight after changing one piece of equipment. Watch how long your shields last and how quickly you can bring down the Scout.
-
-<details>
-<summary><strong>Inside the Wayfarer · Open the fitting screen</strong></summary>
-
-![Wayfarer equipment slots and Cargo filters](assets/0959/wayfarer.png)
-
-The equipment slots surround your ship. Use the Cargo filters on the right to find an item by type or rarity. Open **Workshop** to craft equipment, raise its level, add stars or refine its attributes.
-
-</details>
 
 #### 🟢 Vanguard or Peregrine · Build a faster patrol ship
 
@@ -119,7 +140,17 @@ The equipment slots surround your ship. Use the Cargo filters on the right to fi
 
 ![A ship firing its engines above a planet in the title sequence](assets/0959/flyby.png)
 
-Choose the **Home Sector Alliance**, **Verdant Rift Conservancy** or **Ember Rescue Corps**. Your faction gives your hull its colours and crest. Open **Frontier Atelier** to preview other finishes. The store is open for browsing only.
+Choose the **Home Sector Alliance**, **Verdant Rift Conservancy** or **Ember Rescue Corps**. Your faction gives your hull its colours and crest. Fly alongside another pilot and you can pick out the different markings even on identical hulls.
+
+![Two Wayfarers in different faction colours beside the station](assets/0959/wingmates.png)
+
+### 🟢 Inside Frontier Atelier
+
+![Solstice Express on a Wayfarer in Frontier Atelier with the drone skin and thruster preview](assets/0959/atelier.jpg)
+
+Try **Solstice Express** on a Wayfarer, rotate the hull, then switch on the thrusters to see the paint in motion. Toggle the laser and rocket previews or switch to **Drone** to see how the rest of the formation would look.
+
+**Preview only** · Browsing is free. Purchases are disabled and cosmetic finishes give no combat advantage.
 
 ### Take on a longer flight
 
@@ -143,6 +174,6 @@ Pause playback, skip ahead or go back a track above the minimap. Open the arrow 
 
 [Terms of Service / EULA](EULA.md) · [Privacy notice](PRIVACY_NOTICE.md) · [Game and community rules](GAME_AND_COMMUNITY_RULES.md) · [Third-party notices](THIRD_PARTY_NOTICES.txt)
 
-The header and download banners are AI-assisted promotional artwork. The 13 other images are in-engine captures from local 0.9.5.9 review sessions, including seven staged ship portraits, a two-pilot flight, the title sequence and a close-up of the deck. Pilot names and inventory contents are examples.
+The header and download banners are AI-assisted promotional artwork. The 18 other images are in-engine captures from local 0.9.5.9 review sessions, including staged combat encounters, seven ship portraits, a two-pilot flight, the title sequence and a close-up of the deck. Pilot names and inventory contents are examples.
 
 Daniel's Frontier is proprietary. Public downloads do not grant permission to reuse its code, artwork or other assets. Game source, server packages and owner tools remain private. Third-party components retain their own licences.
