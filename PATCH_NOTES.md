@@ -1,3 +1,18 @@
+# Daniel's Frontier - The Final Frontier | 0.9.6.1
+
+- Enemy patrols spread out more. Nearby enemies can still join the fight.
+- Fixed missing enemy appearances when entering a sector online.
+- Preview several attachments together on different mounts.
+- Event log dividers now follow the window width.
+- Updated the pause menu and centered the Discord label.
+- Check for updates before scanning installed files.
+
+**Returning pilots** - Choose **Check for updates** on the title screen. A clean 0.9.6.0 installation downloaded about 5.1 MB in our local test. Download size depends on the files already installed.
+
+**New pilots** - Download **DanielsFrontier-Windows.zip**, extract it and start **DanielsFrontier.exe**. The other files are handled by the updater.
+
+[Join the official Discord](https://discord.gg/bYGHTZ7juN)
+
 # Daniel's Frontier 0.9.6.0 | The Final Frontier
 
 - A loading screen shows progress as the game prepares ships and flight effects before you enter a sector.
