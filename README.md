@@ -2,7 +2,7 @@
 
 ![Daniel's Frontier - current fleet and orbital fortress promotional artwork](assets/frontier-hero-0955.png)
 
-# Daniel's Frontier
+# Daniel's Frontier - The Final Frontier
 
 **Free to play · Windows 64-bit · Space combat and exploration · Online or Offline**
 
@@ -10,7 +10,7 @@
 
 [Latest patch notes](PATCH_NOTES.md) · [Release history](https://github.com/arusev-fce/DanielsFrontier-Releases/releases) · [Getting started](#download-and-play) · [Fleet guide](#choose-your-next-ship) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
 
-**Current release: v0.9.5.9**
+**Current release: v0.9.6.0**
 
 </div>
 
@@ -18,11 +18,9 @@ Your Wayfarer leaves Home Sector with six laser slots and a choice. Hunt Salvage
 
 ![Wayfarer and five drones firing on the Ironwake Siege Core with lasers and a rocket in flight](assets/0959/ironwake.jpg)
 
-## 0.9.5.9 | Flight and progression
+## 0.9.6.0 | The Final Frontier
 
-Patrols turn more smoothly and fewer enemies rush you as you enter Verdant Rift. Main quests pay more Aurum, dropped chests glow again, and the pilot deck now puts your music controls within reach.
-
-**Returning pilots** · If an equipment slot is empty, check Cargo. Gear above your pilot level stays there until you meet its requirement.
+Watch the loading bar as the game prepares ships and combat effects for your first flight. If several pilots sign in together and the server is busy, the client now waits briefly and tries again.
 
 [Full patch notes](PATCH_NOTES.md) · [Known issues](https://discord.com/channels/1583114960026996818/1583117614048354555)
 
@@ -35,7 +33,7 @@ Patrols turn more smoothly and fewer enemies rush you as you enter Verdant Rift.
 3. **Run `DanielsFrontier.exe`.**
 4. **Choose how to play.** Select **Europe1** to register or sign in without an invitation. Choose **Offline** for a separate single-player pilot.
 
-**Already installed?** Select **Check for updates** on the title screen. Upgrading from an earlier version to 0.9.5.9 downloads the full client once. You can keep your installation, pilots and settings. Future updates can reuse unchanged files.
+**Already installed?** Choose **Check for updates** on the title screen. A clean 0.9.5.9 installation needed about 7.4 MB in our local test. Older versions or missing files can require a larger download.
 
 > **Windows notice** · Windows may show an unrecognized-publisher warning because the executable is unsigned. Use the official download above and keep your security software enabled.
 
