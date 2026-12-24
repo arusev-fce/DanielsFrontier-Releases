@@ -1,3 +1,18 @@
+# Daniel's Frontier 0.9.6.0 | The Final Frontier
+
+- A loading screen shows progress as the game prepares ships and flight effects before you enter a sector.
+- If sign-in is busy, the client waits briefly and retries automatically.
+- Windows now displays the Frontier emblem on the game executable.
+- The Windows package includes the WebView2 installer for pilots who need it.
+
+**Returning pilots** - Choose **Check for updates** on the title screen. A clean 0.9.5.9 installation downloaded about 7.4 MB in our local test. Download size depends on the files already installed.
+
+**New pilots** - Download **DanielsFrontier-Windows.zip**, extract it and start **DanielsFrontier.exe**. The other files are handled by the updater.
+
+[Join the official Discord](https://discord.gg/bYGHTZ7juN)
+
+---
+
 # Daniel's Frontier 0.9.5.9 | Flight and progression
 
 - Enemy patrols turn more smoothly and crowd new arrivals less often.
