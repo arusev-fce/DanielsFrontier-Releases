@@ -1,3 +1,14 @@
+# Daniel's Frontier - The Final Frontier | 0.9.6.2
+
+- Main quests now use the same rewards online and offline. The full story awards 6.5 million Aurum.
+- Aligned ship prices, pilot level requirements and sector present rewards. Under-level gear returns to inventory.
+- Fixed enemy skins snapping back during destruction and delayed ship status updates.
+- Corrected Vanguard and starter equipment hints and removed unnecessary scrolling in the Shop.
+
+Use Check for updates from the title screen.
+
+**Returning pilots** ? Choose **Check for updates** on the title screen. An unmodified 0.9.6.1 client downloaded approximately 5.1 MB in testing.
+
 # Daniel's Frontier - The Final Frontier | 0.9.6.1
 
 - Enemy patrols spread out more. Nearby enemies can still join the fight.
