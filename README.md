@@ -10,7 +10,7 @@
 
 [Latest patch notes](PATCH_NOTES.md) · [Release history](https://github.com/arusev-fce/DanielsFrontier-Releases/releases) · [Getting started](#download-and-play) · [Fleet guide](#choose-your-next-ship) · [Game rules](GAME_AND_COMMUNITY_RULES.md)
 
-**Current release: v0.9.6.1**
+**Current release: v0.9.6.2**
 
 </div>
 
@@ -18,9 +18,9 @@ Your Wayfarer leaves Home Sector with six laser slots and a choice. Hunt Salvage
 
 ![Wayfarer and five drones firing on the Ironwake Siege Core with lasers and a rocket in flight](assets/0959/ironwake.jpg)
 
-## 0.9.6.1 | The Final Frontier
+## 0.9.6.2 | The Final Frontier
 
-Patrols now spread out across the sector. Nearby enemies can still join the fight, so watch your approach. In the Atelier, try several attachments together before choosing your look.
+Your main quest line now awards 6.5 million Aurum in total, online and offline. Ship prices and pilot level requirements match across modes. If you have equipment above your level, look for it in your inventory.
 
 [Full patch notes](PATCH_NOTES.md) · [Known issues](https://discord.com/channels/1583114960026996818/1583117614048354555)
 
@@ -33,7 +33,7 @@ Patrols now spread out across the sector. Nearby enemies can still join the figh
 3. **Run `DanielsFrontier.exe`.**
 4. **Choose how to play.** Select **Europe1** to register or sign in without an invitation. Choose **Offline** for a separate single-player pilot.
 
-**Already installed?** Choose **Check for updates** on the title screen. A clean 0.9.6.0 installation needed about 5.1 MB in our local test. Older versions or missing files can require a larger download.
+**Already installed?** Choose **Check for updates** on the title screen. A clean 0.9.6.1 installation needed about 5.1 MB in our local test. Older versions or missing files can require a larger download.
 
 > **Windows notice** · Windows may show an unrecognized-publisher warning because the executable is unsigned. Use the official download above and keep your security software enabled.
 
