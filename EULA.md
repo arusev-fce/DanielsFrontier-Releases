@@ -105,7 +105,7 @@ service restrictions where reasonably possible. Urgent security or legal
 issues may require earlier action. Mandatory update, conformity and remedy
 rights remain unaffected wherever they apply.
 
-Use only official downloads. Where included, the game updater verifies package size and SHA256 before installing managed files and retains an installation backup. Store-managed editions use the relevant store’s update process. Keep
+Use only official downloads. The current Windows updater checks a digitally signed file list and verifies download sizes and SHA-256 hashes before installing managed files. It can download individual files, patches or the complete package and retains an installation backup. The update signature is separate from Windows publisher signing. Store-managed editions use the relevant store’s update process. Keep
 separate backups of valuable offline saves.
 
 We do not promise uninterrupted availability or an indefinite online service.

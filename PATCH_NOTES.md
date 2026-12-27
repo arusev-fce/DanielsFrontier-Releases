@@ -5,9 +5,7 @@
 - Fixed enemy skins snapping back during destruction and delayed ship status updates.
 - Corrected Vanguard and starter equipment hints and removed unnecessary scrolling in the Shop.
 
-Use Check for updates from the title screen.
-
-**Returning pilots** ? Choose **Check for updates** on the title screen. An unmodified 0.9.6.1 client downloaded approximately 5.1 MB in testing.
+**Returning pilots** · Choose **Check for updates** on the title screen. The updater checks your files and retrieves missing or changed content. A clean update from 0.9.6.1 took about 5.1 MB in testing.
 
 # Daniel's Frontier - The Final Frontier | 0.9.6.1
 

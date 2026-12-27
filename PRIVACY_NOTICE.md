@@ -2,7 +2,7 @@
 
 17 December 2026 · Free release
 
-Technical update: 20 December 2026 (version 0.9.5.7).
+Technical update · 27 December 2026 · 0.9.6.2
 
 ## Before you connect
 
@@ -39,6 +39,8 @@ We process your ships, equipment, balances, inventory, skills, XP, Honor, positi
 **Support and legal duties.** If you submit a support ticket, the server stores your pilot name and message and may email them to support. Attaching a diagnostic receipt includes a summary of measurements. Do not put passwords or other sensitive details in your message. We use contact details, messages and the minimum verification information needed for requested support under point (b), to meet applicable obligations such as responding to GDPR rights requests under point (c), and to resolve disputes under point (f). We do not routinely request real names, street addresses, identity documents, payment details, camera, microphone or GPS data. Game positions are fictional coordinates. Attachments and messages may reveal information you choose to share.
 
 ## Device storage and security checks
+
+The Windows updater compares managed game files with a signed file list on your device. Download requests can indicate which files or patches your installation needs.
 
 The game stores local saves and backups, profile lists, display and HUD preferences, logs, server selection, update caches and installation backups. Display settings can include monitor and window details. Uninstalling may leave files behind.
 

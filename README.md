@@ -33,7 +33,7 @@ Your main quest line now awards 6.5 million Aurum in total, online and offline. 
 3. **Run `DanielsFrontier.exe`.**
 4. **Choose how to play.** Select **Europe1** to register or sign in without an invitation. Choose **Offline** for a separate single-player pilot.
 
-**Already installed?** Choose **Check for updates** on the title screen. A clean 0.9.6.1 installation needed about 5.1 MB in our local test. Older versions or missing files can require a larger download.
+**Already installed?** Choose **Check for updates** on the title screen. The updater checks your installed files against a signed list and downloads the changes you need. Updating a clean 0.9.6.1 installation took about 5.1 MB in testing. Older clients may download the full ZIP automatically.
 
 > **Windows notice** · Windows may show an unrecognized-publisher warning because the executable is unsigned. Use the official download above and keep your security software enabled.
 
@@ -170,7 +170,7 @@ Pause playback, skip ahead or go back a track above the minimap. Open the arrow 
 - **Can't sign in?** Check the selected server. Europe1 accounts are separate from invitation-only private server accounts.
 - **Looking for an item or enemy?** Search the in-game **Encyclopedia** by name. Open **Help & info** for support and legal information.
 
-[Terms of Service / EULA](EULA.md) · [Privacy notice](PRIVACY_NOTICE.md) · [Game and community rules](GAME_AND_COMMUNITY_RULES.md) · [Third-party notices](THIRD_PARTY_NOTICES.txt)
+[Terms of Service / EULA](EULA.md) · [Privacy notice](PRIVACY_NOTICE.md) · [Game and community rules](GAME_AND_COMMUNITY_RULES.md) · [Technology notice](TECHNOLOGY_NOTICE.md) · [Third-party notices](THIRD_PARTY_NOTICES.txt) · [Music credits](MUSIC_CREDITS.md)
 
 The header and download banners are AI-assisted promotional artwork. The 18 other images are in-engine captures from local 0.9.5.9 review sessions, including staged combat encounters, seven ship portraits, a two-pilot flight, the title sequence and a close-up of the deck. Pilot names and inventory contents are examples.
 

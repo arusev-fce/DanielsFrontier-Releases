@@ -2,6 +2,8 @@ Daniel's Frontier includes third-party software. Its proprietary notice does not
 
 Godot 4.7.2: Licenses/Dependencies/Godot/4.7.2/
 GodotSharp 4.7.2: Licenses/Dependencies/GodotSharp/4.7.2/
+Music credits and licence details appear in MUSIC_CREDITS.md.
+
 Microsoft.NETCore.App.Runtime.win-x64 11.0.1: Licenses/Dependencies/Microsoft.NETCore.App.Runtime.win-x64/11.0.1/
 Microsoft.Web.WebView2 1.0.4314.35: Licenses/Dependencies/Microsoft.Web.WebView2/1.0.4314.35/
 

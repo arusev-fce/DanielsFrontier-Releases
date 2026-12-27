@@ -2,6 +2,8 @@
 
 17 December 2026 · Free release
 
+Technical update · 27 December 2026 · 0.9.6.2
+
 ## Operator and contact
 
 Operator: Aleksander Kapitanidis, an individual based in Sofia 1000, Central district, Bulgaria.
@@ -41,9 +43,9 @@ rendering and UI systems. The Windows release uses these runtime components:
 | --- | --- |
 | DiscordRichPresence and Newtonsoft.Json | Optional Discord desktop activity and message serialization |
 | Godot .NET 4.7.2 and GodotSharp | Game engine and managed engine interface |
-| .NET 8.0.32 | Client/updater runtime components |
+| .NET 11.0.1 | Windows game runtime |
 | Microsoft.Web.WebView2 SDK 1.0.4314.35 | Embedded registration verification; the Evergreen browser runtime is installed/updated separately |
-| ASP.NET Core / .NET 10.0.13 | Dedicated server |
+| ASP.NET Core / .NET 11.0.1 | Dedicated server |
 | Microsoft.Data.Sqlite.Core 10.0.10, SQLitePCLRaw 3.0.5 and SQLite 3.53.4 | Server persistence |
 
 The dedicated server and owner administration tools are separate from the
@@ -56,7 +58,7 @@ providers described in the [Privacy Notice](PRIVACY_NOTICE.md).
 
 ## Cosmetic previews
 
-Frontier Atelier previews and simulated orders are limited to offline development tests. The public game does not accept cosmetic payments. Cosmetic choices never change combat, rewards or progression.
+In Frontier Atelier you can preview cosmetics on your ship. The public store is read-only. You cannot place orders or make payments. Cosmetic choices never change combat, rewards or progression.
 
 Other pilots can see equipped ship, drone, nameplate and weapon appearances when online appearance sharing is available. Enemy, station, buoy and portal choices stay on the local device.
 
